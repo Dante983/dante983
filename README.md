@@ -6,7 +6,6 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_site-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://dante983.github.io/portfolio/)
 [![Volt Studio](https://img.shields.io/badge/Volt_Studio-GitHub_org-00ADD8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VoltStudio-dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikola-savi%C4%87-10b8b9179/)
 [![Email](https://img.shields.io/badge/Email-Say_hello-8B89CC?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:savicn209@proton.me)
 [![Profile views](https://komarev.com/ghpvc/?username=Dante983&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS)](https://github.com/Dante983)
 
