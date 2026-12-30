@@ -14,17 +14,17 @@
 
 ## ⚡ Volt Studio — software solutions & automation
 
-I run **[Volt Studio](https://github.com/VoltStudio-dev)**, my one-person studio for software solutions and automation. I design, build, and ship products end to end — from database schema to a deployed Linux server.
+I run **[Volt Studio](https://voltstudio.dev)**, a small one-person software studio from Banja Luka, building for small and medium companies. Technology is a tool, not the goal — I pick what is easiest to maintain in your environment.
 
-**What I build:**
+**What I do** ([full list on the studio site](https://voltstudio.dev/services)):
 
-- **Business web applications** — CRUD systems, order management, internal tools (Laravel + React/TypeScript)
-- **Dashboards & reporting** — charts, KPIs, and reports that make business data readable
-- **Workflow automation** — replacing repetitive manual work with reliable software
-- **REST APIs & integrations** — clean, documented, maintainable
-- **Deployment & CI/CD** — GitHub Actions pipelines, nginx + PHP-FPM, self-hosted servers
+- **Business applications & internal systems** — apps for orders, customers, inventory, work orders or service records, shaped around your rules and roles
+- **Business process automation** — connecting steps done by hand: data entry, checks, notifications, document generation, daily overviews
+- **Integration of existing systems** — linking accounting, warehouse or sales software over APIs instead of double entry
+- **Reporting & analytics** — revenue, cost, inventory and performance views calculated from your actual data
+- **Maintenance & improvement of existing software** — taking over an existing system, fixing concrete issues, improving it step by step
 
-Explore the studio's flagship project: **[volt-studio-website](https://github.com/VoltStudio-dev/volt-studio-website)** — a Laravel + Inertia + React/TypeScript site with two working demos: an order-management app and a business dashboard with reports.
+Explore the studio's flagship project: **[volt-studio-website](https://github.com/VoltStudio-dev/volt-studio-website)** — the studio's live site, with two working demos: an order-management app and a business dashboard with reports.
 
 ## About me
 
