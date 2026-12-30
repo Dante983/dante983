@@ -2,14 +2,29 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:00ADD8&height=220&section=header&text=Nikola%20Savi%C4%87&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Backend-first%20Full-Stack%20Developer&descSize=19&descAlignY=55&descAlign=50)
 
-### I build reliable backends with Laravel and Go — and bring them to life with modern frontend frameworks.
+### Backend-first full-stack developer — and founder of **[Volt Studio](https://github.com/VoltStudio-dev)**, a one-person software solutions & automation studio.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_site-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://dante983.github.io/portfolio/)
+[![Volt Studio](https://img.shields.io/badge/Volt_Studio-GitHub_org-00ADD8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VoltStudio-dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikola-savi%C4%87-10b8b9179/)
-[![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:savicn209@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Say_hello-8B89CC?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:savicn209@proton.me)
 [![Profile views](https://komarev.com/ghpvc/?username=Dante983&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS)](https://github.com/Dante983)
 
 </div>
+
+## ⚡ Volt Studio — software solutions & automation
+
+I run **[Volt Studio](https://github.com/VoltStudio-dev)**, my one-person studio for software solutions and automation. I design, build, and ship products end to end — from database schema to a deployed Linux server.
+
+**What I build:**
+
+- **Business web applications** — CRUD systems, order management, internal tools (Laravel + React/TypeScript)
+- **Dashboards & reporting** — charts, KPIs, and reports that make business data readable
+- **Workflow automation** — replacing repetitive manual work with reliable software
+- **REST APIs & integrations** — clean, documented, maintainable
+- **Deployment & CI/CD** — GitHub Actions pipelines, nginx + PHP-FPM, self-hosted servers
+
+Explore the studio's flagship project: **[volt-studio-website](https://github.com/VoltStudio-dev/volt-studio-website)** — a Laravel + Inertia + React/TypeScript site with two working demos: an order-management app and a business dashboard with reports.
 
 ## About me
 
@@ -17,25 +32,28 @@
 package main
 
 type Developer struct {
-    Name      string
-    Location  string
-    Backend   []string
-    Frontend  []string
-    Workflow  []string
-    FunFact   string
+    Name     string
+    Location string
+    Studio   string
+    Backend  []string
+    Frontend []string
+    Workflow []string
+    FunFact  string
 }
 
 var nikola = Developer{
     Name:     "Nikola Savić",
     Location: "Banja Luka",
+    Studio:   "Volt Studio — github.com/VoltStudio-dev",
     Backend:  []string{"Laravel", "PHP", "Go"},
     Frontend: []string{"React", "Vue", "Angular", "TypeScript"},
-    Workflow: []string{"Neovim", "tmux", "Docker", "Linux"},
+    Workflow: []string{"Neovim", "tmux", "Docker", "GitHub Actions", "Linux"},
     FunFact:  "Flight simulation enthusiast and aspiring goblin",
 }
 ```
 
-- 🔭 Currently building **[AssistFlow Platform](https://github.com/AssistsFlow/AssistFlow)** in Laravel/React
+- 🔭 Founder of **[Volt Studio](https://github.com/VoltStudio-dev)** — software solutions & automation for business clients
+- 🚧 Also building **[AssistFlow Platform](https://github.com/AssistsFlow/AssistFlow)** in Laravel/React
 - ⚙️ Interested in clean APIs, maintainable architecture, queues, caching, and developer tooling
 - 🌱 Going deeper into the Go ecosystem while keeping Laravel as my first backend love
 - 🛠️ Happiest in a terminal with Neovim and tmux
@@ -66,7 +84,8 @@ var nikola = Developer{
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[AssistFlow Platform](https://github.com/AssistsFlow/AssistFlow)** | A support platform currently under active development. | Laravel · PHP · React|
+| **[Volt Studio Website](https://github.com/VoltStudio-dev/volt-studio-website)** | The studio's main site, with two working demos: order management & a business dashboard with reports. | Laravel · React · TypeScript |
+| **[AssistFlow Platform](https://github.com/AssistsFlow/AssistFlow)** | A support platform currently under active development. | Laravel · PHP · React |
 | **[Clickalytic Analytics](https://github.com/Dante983/ghostscript-analytics)** | An analytics platform currently under active development. | Go |
 | **[Snippetbox](https://github.com/Dante983/snippetbox)** | A secure web application for creating and managing code snippets. | Go · MySQL · TLS |
 | **[Go Blog](https://github.com/Dante983/go-blog)** | A personal blogging platform built around server-driven interactions. | Go · HTMX · MySQL |
@@ -89,7 +108,7 @@ var nikola = Developer{
 
 ### Let's build something useful.
 
-Open to interesting backend, full-stack, and open-source conversations.
+Open to business applications, automation, and backend projects through **[Volt Studio](https://github.com/VoltStudio-dev)**.
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:00ADD8&height=120&section=footer)
 
